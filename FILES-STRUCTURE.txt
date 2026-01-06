@@ -1,0 +1,115 @@
+CẤU TRÚC FILES & FOLDERS - HOTEL BOOKING PHASE 1
+================================================
+
+📁 Hotel Booking Phase 1/
+│
+├── 📁 app/                          # Backend Code
+│   ├── 📁 Http/
+│   │   ├── 📁 Controllers/
+│   │   │   ├── 📁 Admin/
+│   │   │   │   ├── AdminDashboardController.php
+│   │   │   │   ├── AdminHotelController.php
+│   │   │   │   └── AdminBookingController.php
+│   │   │   ├── 📁 Auth/
+│   │   │   │   ├── AuthenticatedSessionController.php
+│   │   │   │   └── RegisteredUserController.php
+│   │   │   ├── BookingController.php
+│   │   │   ├── HotelController.php
+│   │   │   └── ProfileController.php
+│   │   └── 📁 Middleware/
+│   │       └── AdminMiddleware.php
+│   ├── 📁 Models/
+│   │   ├── User.php
+│   │   ├── Hotel.php
+│   │   ├── Room.php
+│   │   ├── Booking.php
+│   │   ├── Review.php
+│   │   └── Amenity.php
+│   └── 📁 Providers/
+│       └── AppServiceProvider.php
+│
+├── 📁 database/                     # Database
+│   ├── 📁 migrations/
+│   │   ├── 2024_01_01_000001_create_hotels_table.php
+│   │   ├── 2024_01_01_000002_create_rooms_table.php
+│   │   ├── 2024_01_01_000003_create_bookings_table.php
+│   │   ├── 2024_01_01_000004_create_reviews_table.php
+│   │   ├── 2024_01_01_000005_create_amenities_table.php
+│   │   └── 2024_01_01_000006_add_is_admin_to_users_table.php
+│   └── 📁 seeders/
+│       └── DatabaseSeeder.php
+│
+├── 📁 routes/                       # Route Definitions
+│   ├── web.php                      # Web routes
+│   ├── api.php                      # API routes
+│   ├── auth.php                     # Authentication routes
+│   └── admin.php                    # Admin routes
+│
+├── 📁 resources/                    # Frontend Resources
+│   └── 📁 views/
+│       ├── 📁 layouts/
+│       │   └── app.blade.php
+│       ├── 📁 hotels/
+│       │   ├── index.blade.php      # Homepage
+│       │   ├── search.blade.php     # Search results
+│       │   └── detail.blade.php     # Hotel detail
+│       ├── 📁 bookings/
+│       │   ├── index.blade.php      # My bookings
+│       │   └── show.blade.php       # Booking detail
+│       ├── 📁 auth/
+│       │   ├── login.blade.php
+│       │   └── register.blade.php
+│       ├── 📁 profile/
+│       │   └── edit.blade.php
+│       └── 📁 admin/
+│           ├── 📁 layouts/
+│           │   └── app.blade.php
+│           ├── dashboard.blade.php
+│           ├── 📁 hotels/
+│           │   ├── index.blade.php
+│           │   ├── create.blade.php
+│           │   ├── edit.blade.php
+│           │   └── show.blade.php
+│           └── 📁 bookings/
+│               ├── index.blade.php
+│               └── show.blade.php
+│
+├── 📄 composer.json                 # PHP Dependencies
+├── 📄 package.json                  # NPM Dependencies
+├── 📄 env.example                   # Environment Template
+├── 📄 .gitignore                    # Git Ignore Rules
+│
+└── 📚 DOCUMENTATION/                # Tài liệu hướng dẫn
+    ├── README.md                    # Tổng quan
+    ├── INDEX.md                     # Mục lục tài liệu
+    ├── START-HERE.md                # ⭐ Bắt đầu tại đây
+    ├── SETUP-GUIDE.md               # Hướng dẫn setup
+    ├── QUICK-START.md               # Quick start
+    ├── COPY-REPLACE-INSTRUCTIONS.md # Copy/replace guide
+    ├── TESTING-GUIDE.md             # Testing guide
+    ├── PROJECT-STRUCTURE.md         # Cấu trúc project
+    ├── FILES-TO-COPY.txt            # Files cần copy
+    ├── CHECKLIST-BEFORE-COPY.md     # Checklist
+    ├── COMPLETE-SYSTEM-SUMMARY.md   # Tổng kết
+    ├── ADMIN-PANEL-COMPLETE.md      # Admin panel docs
+    ├── AUTHENTICATION-COMPLETE.md   # Auth docs
+    ├── FRONTEND-COMPLETE.md         # Frontend docs
+    ├── CURSOR-PROMPTS.md            # Cursor AI prompts
+    ├── DATABASE-TEST-SCRIPTS.sql    # Test SQL scripts
+    ├── READY-TO-DEPLOY.md           # Deployment checklist
+    ├── FIX-ENV-ISSUE.md             # Fix .env issues
+    ├── FIX-AUTH-ROUTES.md           # Fix auth issues
+    ├── CREATE-ENV-FILE.md           # Create .env
+    └── REGISTER-ADMIN-MIDDLEWARE.md # Middleware setup
+
+================================================
+TỔNG KẾT:
+- Controllers: 8 files
+- Models: 6 files
+- Migrations: 6 files
+- Routes: 4 files
+- Views: 15+ files
+- Documentation: 20+ files
+
+================================================
+

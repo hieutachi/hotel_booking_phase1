@@ -1,0 +1,51 @@
+FILES & FOLDERS CẦN COPY VÀO LARAVEL PROJECT MỚI
+================================================
+
+✅ COPY CÁC FOLDER/ FILES SAU:
+
+📁 app/
+   └── Toàn bộ folder app/ (Http/Controllers, Models, Providers, Middleware)
+
+📁 database/
+   ├── migrations/ (tất cả migration files)
+   └── seeders/ (DatabaseSeeder.php)
+
+📁 routes/
+   ├── web.php
+   ├── api.php
+   ├── auth.php
+   └── admin.php
+
+📁 resources/views/
+   └── Toàn bộ folder views/ (layouts, admin, auth, hotels, bookings, profile)
+
+📄 composer.json
+📄 package.json
+📄 env.example
+📄 .gitignore    
+
+📁 Documentation (tùy chọn)
+   └── Tất cả các file .md
+
+================================================
+
+❌ KHÔNG COPY CÁC FOLDER SAU:
+
+❌ vendor/ (sẽ cài lại: composer install)
+❌ node_modules/ (sẽ cài lại: npm install)
+❌ .env (sẽ copy từ .env.example)
+
+================================================
+
+SAU KHI COPY, CHẠY:
+
+1. composer install
+2. npm install
+3. cp .env.example .env
+4. php artisan key:generate
+5. php artisan migrate
+6. php artisan db:seed
+7. php artisan serve
+
+Xem chi tiết: COPY-REPLACE-INSTRUCTIONS.md
+
